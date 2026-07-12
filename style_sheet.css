@@ -1,0 +1,215 @@
+body{
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.936);
+}
+
+.mainBorder{
+    border: 1px solid rgb(55, 55, 56);
+    background-color: rgba(40, 39, 39, 0.792);
+    width: 500px;
+    border-radius: 20px;
+    padding: 0px 0px 20px 20px;
+    margin: 50px auto;
+}
+
+img{
+    width: 130px;
+    height: 140px;
+    border-radius: 10px;
+}
+.nameandimag{
+    display: flex;
+    align-items: center; 
+    gap: 40px;
+}
+*{
+    font-family: sans-serif;
+}
+button{
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(55, 55, 56);
+    border-color: hsl(45, 100%, 72%);
+}
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.parent{
+    display: flex;
+    justify-content: flex-end;
+}
+.navbar{
+    display: inline-block;
+    color: hsl(45, 100%, 72%);
+    border: 1px solid rgb(55, 55, 56);
+    border-radius: 0px 20px 0px 20px;
+    box-shadow: -10px 5px 20px ;
+    font-size: 14px;
+    text-align: center;
+}
+.navbar a{
+    margin: 0 20px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 1s;
+}
+.navbar a.active{
+    color: hsl(45, 100%, 72%);
+    text-shadow: 0 0 10px hsl(45, 100%, 72%);
+}
+.aboutBorder{
+    border: 1px solid rgb(55, 55, 56);
+    background-color: rgba(40, 39, 39, 0.792);
+    width: 480px;
+    border-radius: 20px;
+    padding: 20px 20px 20px 20px;
+    margin: 50px auto;
+}
+.about-me{
+    letter-spacing: 1px; 
+    line-height: 30px;
+}
+.line{
+    background-color: hsl(45, 100%, 72%);
+    border: 0;
+    width: 60px;
+    height: 10px;
+}
+.tracks{
+    border: 1px solid rgb(55, 55, 56);
+    background-color: rgba(40, 39, 39, 0.792);
+    width: 400px;
+    border-radius: 20px;
+    padding: 0px 10px 10px 10px;
+    margin: auto;
+}
+.icontanddetails{
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+}
+.icontrack{
+    width: 50px;
+    height: 50px;
+}
+.borderclint{
+    display: inline-block;
+    border: 1px;
+    background-color: rgb(55, 55, 56);;
+    border-radius: 25px;
+    margin-top: -55px;
+}
+.clinticon{
+    width: 90px;
+    height: 90px;
+}
+h4{
+    color:rgb(143, 147, 152);
+    margin-top: -15px;
+}
+.ramy{
+    letter-spacing: 1px; 
+    line-height: 30px;
+}
+.line1{
+    display: block;
+    margin: 0 20px 1px 1px;
+    background-color: rgb(143, 147, 152);
+    border: 0;
+    width: 480px;
+    height: 1px;
+}
+.info{
+    width: 350px;
+    padding: 1px 1px 1px 1px;
+}
+.icontandmyinformation{
+    display: flex;
+    align-items: center; 
+    gap: 15px;
+}
+.informationicon{
+    display: inline-block;
+    border: 1px;
+    background-color: rgb(55, 55, 56);;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 1px;
+}
+h5{
+    color: #807d7df6;
+}
+.row{
+    display: flex;
+    align-items: center; 
+    gap: 80px;
+}
+.mediaIcon{
+    width: 32px;
+    height: 40px;
+}
+html{
+    scroll-behavior: smooth;
+}
+.educationicon{
+    display: inline-block;
+    border: 1px;
+    background-color: rgb(55, 55, 56);;
+    border-radius: 10px;
+    height: 40px;
+    width: 40px; 
+    padding: 1px 7px 7px 7px;
+}
+span{
+    color: hsl(45, 100%, 72%);
+}
+.timeline-item-title{
+    font-weight: bold;
+    color: #ffffff;
+}
+p{
+    color: rgb(168, 167, 164);
+}
+ul{
+    color: hsl(45, 100%, 72%);
+    
+}
+li::marker{
+    font-size: 25px;
+}
+.skills{
+    border: 1px solid rgb(55, 55, 56);
+    background-color: rgba(40, 39, 39, 0.792);
+    width: 400px;
+    border-radius: 20px;
+    padding: 40px 20px 40px 20px;
+    margin:  auto;
+    
+}
+.test{
+    padding: 10px 20px 40px 20px;
+}
+.progress{
+    width: 300px;
+    height: 8px;
+    background-color: #444;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill{
+    width: 80%; 
+    height: 100%;
+    background-color: hsl(45, 100%, 72%);
+    border-radius: 20px;
+}
+.textskils{
+    color:rgb(211, 212, 214);
+    margin-top: 15px;
+}
+.my-projects{
+    width: 100%;
+    height: 200px;
+}
